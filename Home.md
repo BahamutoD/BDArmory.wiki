@@ -1,0 +1,73 @@
+#Welcome to the BDArmory wiki!
+BDArmory is a mod for the ever popular game [Kerbal Space Program](https://kerbalspaceprogram.com), adding various gun turrets and other weapon systems to the game.
+
+##[Missiles](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AIM-120 AMRAAM Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AGM-88 HARM Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [HE-KV-1 Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AGM-114 Hellfire Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AGM-65 Maverick Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [PAC-3 Intercept Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [RBS-15 Cruise Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AIM-9 Sidewinder Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [BGM-71 Tow Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##[Bombs](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AGM-86C Cruise Missile](https://github.com/BahamutoD/BDArmory/wiki/)
+* [CBU-87 Cluster Bomb](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Mk83 JDAM Bomb](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Mk82 Bomb](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Mk82 SnakeEye Bomb](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##[Radars](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AWACS Detection Radar](https://github.com/BahamutoD/BDArmory/wiki/)
+* [TWS Locking Radar](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Large Detection Radar](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##[Turrets](https://github.com/BahamutoD/BDArmory/wiki/)
+* [20mm Vulcan](https://github.com/BahamutoD/BDArmory/wiki/)
+* [USAF Airborne Laser](https://github.com/BahamutoD/BDArmory/wiki/)
+* [.50cal Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Vulcan Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Goalkeeper CIWS](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Hydra-70 Rocket Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [M1 Abrams Cannon](https://github.com/BahamutoD/BDArmory/wiki/)
+* [M102 Howitzer (Radial)](https://github.com/BahamutoD/BDArmory/wiki/)
+* [M230 Chain Gun Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Jernas Missile Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Oerlikon Millennium Cannon](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Patriot Launcher Turret](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Tow Launcher](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##[Guns and other fixed direction weapons.](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Vulcan (Hidden)](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Browning .50cal AN/M2](https://github.com/BahamutoD/BDArmory/wiki/)
+* [GAU-8 30x173mm Cannon](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Hydra-70 Rocket Pod](https://github.com/BahamutoD/BDArmory/wiki/)
+* [S-8KOM Rocket Pod](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##[Utilities](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Weapon Manager](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Adjustable Missile Rail](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AI Pilot Flight Computer](https://github.com/BahamutoD/BDArmory/wiki/)
+* [20mm Ammunition Box](https://github.com/BahamutoD/BDArmory/wiki/)
+* [30mm Ammunition Box](https://github.com/BahamutoD/BDArmory/wiki/)
+* [50cal Ammunition Box](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Cannon Ammunition Box](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Modular Missile Guidance](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Chaff Dispenser](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Flare Dispenser](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Smoke Countermeasure Pod](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AN/ALQ-131 ECM Jammer](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Radar Data Receiver](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AN/APG-63 Radome](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AN/APG-63 Inline Radome](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AN/APG-63 Radome (Snub)](https://github.com/BahamutoD/BDArmory/wiki/)
+* [Small High Explosive Warhead](https://github.com/BahamutoD/BDArmory/wiki/)
+* [FLIR Targeting Ball](https://github.com/BahamutoD/BDArmory/wiki/)
+* [AN/AAQ-28 Targeting Pod](https://github.com/BahamutoD/BDArmory/wiki/)
+
+##Videos/Tutorials
+
+###Editors note
+> Speak softly, and carry a big stick. -Theodore Roosevelt
